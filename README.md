@@ -10,8 +10,11 @@ El objetivo es tener todas mis utilidades organizadas en un único lugar, para p
 # 📂 Contenido
 
 - 🌐 HTML / CSS — Páginas web, interfaces y ejemplos de diseño.
+
 - 🐍 Python — Scripts de automatización, utilidades y herramientas.
+
 - ⚡ JavaScript — Funciones, scripts y herramientas web.
+
 - 🔧 Otros lenguajes — Experimentos, pruebas y utilidades diversas.
 
 ---
